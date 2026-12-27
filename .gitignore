@@ -1,0 +1,9 @@
+*
+!*/
+!*.md
+!*.py
+!*.yml
+!.github/cover.svg
+!recipes/photos/*.jpg
+!LICENSE
+!.gitignore
